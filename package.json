@@ -15,7 +15,12 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "echo \"Tests coming soon\" && exit 0"
+    "test": "echo \"Tests coming soon\" && exit 0",
+    "start": "./scripts/start.sh",
+    "stop": "./scripts/stop.sh",
+    "check": "./scripts/check.sh",
+    "typecheck": "tsc --noEmit",
+    "typecheck:watch": "tsc --noEmit --watch"
   },
   "dependencies": {
     "react": "^19.1.1",

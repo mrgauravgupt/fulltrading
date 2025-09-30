@@ -1,4 +1,5 @@
-import { createTheme, ThemeOptions } from '@mui/material/styles';
+import { createTheme } from '@mui/material/styles';
+import type { ThemeOptions } from '@mui/material/styles';
 
 // Custom color palette for trading app
 const themeOptions: ThemeOptions = {

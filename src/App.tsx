@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import { Box } from '@mui/material';
 import { useAppSelector } from './store/store';
 import LoginPage from './components/auth/LoginPage';
+import OAuthCallback from './components/auth/OAuthCallback';
 import Dashboard from './components/dashboard/Dashboard';
 
 function App() {
@@ -26,7 +27,7 @@ function App() {
           {/* OAuth Callback Route */}
           <Route
             path="/callback"
-            element={<LoginPage />}
+            element={<OAuthCallback />}
           />
 
           {/* Default Route */}

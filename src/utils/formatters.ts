@@ -4,7 +4,7 @@
  * IMPORTANT: Always handles 'N/A' values properly
  */
 
-import { DataOrNA } from '../types';
+import type { DataOrNA } from '../types';
 
 /**
  * Format number as Indian currency (₹)

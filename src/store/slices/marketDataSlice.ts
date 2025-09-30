@@ -1,5 +1,6 @@
-import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { IMarketDataState, INiftyData, IMarketQuote } from '../../types';
+import { createSlice } from '@reduxjs/toolkit';
+import type { PayloadAction } from '@reduxjs/toolkit';
+import type { IMarketDataState, INiftyData, IMarketQuote } from '../../types';
 
 const initialState: IMarketDataState = {
   nifty50: null,

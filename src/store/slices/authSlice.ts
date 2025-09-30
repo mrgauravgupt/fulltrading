@@ -1,5 +1,6 @@
-import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { IAuthState, ISessionData } from '../../types';
+import { createSlice } from '@reduxjs/toolkit';
+import type { PayloadAction } from '@reduxjs/toolkit';
+import type { IAuthState, ISessionData } from '../../types';
 
 const initialState: IAuthState = {
   isAuthenticated: false,
